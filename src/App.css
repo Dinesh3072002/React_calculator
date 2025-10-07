@@ -1,38 +1,100 @@
-.App {
+/* Body background */
+body {
+  background: linear-gradient(135deg, #2d07ba, #080200); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Main calculator container */
+.calc-main {
+  background: #2d2a42; 
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
   text-align: center;
+  width: 300px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.calc-main h2 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 24px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Input field */
+
+.calc-main input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #3c375a;
+  color: #fff;
+  text-align: right;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Buttons grid container */
+
+.calc-head {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Buttons base style */
+
+.calc-head button {
+  padding: 15px 20px;
+  font-size: 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.calc-head button:hover {
+  transform: scale(1.05);
+}
+
+/* Number buttons */
+.num-btn {
+  background: #6a5acd;
+  color: #fff;
+}
+.num-btn:hover {
+  background: #7c6df3;
+}
+
+/* Operator buttons */
+.op-btn {
+  background: #ffb74d;
+  color: #2e2e2e;
+}
+.op-btn:hover {
+  background: #ffc870;
+}
+
+/* Equals button */
+.equals-btn {
+  background: #4caf50;
+  color: #fff;
+}
+.equals-btn:hover {
+  background: #66bb6a;
+}
+
+/* Clear button (C or AC) */
+.clear-btn {
+  background: #e53935;
+  color: #fff;
+}
+.clear-btn:hover {
+  background: #ef5350;
 }
